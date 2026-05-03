@@ -1,0 +1,294 @@
+/* RESET CLAVE */
+body {
+  margin: 0;
+   background-image: url(img/BACKGROUND-fechaq.png);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* TIPOGRAFÍA */
+@font-face {
+  font-family: 'CrimsonPro';
+  src: url(font/CrimsonPro-Italic-VariableFont_wght.ttf) format(truetype);
+
+  font-family: 'CrimsonPro';
+  src: url(font/CrimsonPro-VariableFont_wght.ttf) format(truetype)
+}
+
+/* IMÁGENES */
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* RESPONSIVE REAL */
+#Fecha {
+  color: #ffffff;
+  font-size: clamp(60px, 10vw, 120px);
+  padding: 40px 10px;
+  padding-top: 50px;
+  text-align: center;
+    text-shadow:
+ 0 0 2px rgba(255,255,255,0.8),
+    0 0 4px rgba(255,255,255,0.6),
+    0 0 8px rgba(255,255,255,0.4);
+}
+
+.dia {
+  font-family: "rosalinda", sans-serif;
+}
+
+.numero {
+  font-family: CrimsonPro;
+}
+
+#Countdown {
+  color: #ffffff;
+  font-family: CrimsonPro;
+  font-size: clamp(30px, 8vw, 80px);
+  padding: 40px 10px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: nowrap;
+}
+
+.mb-4 {
+  font-size: 40px;
+}
+
+/* FIX BOOTSTRAP*/
+.row {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+#Fecha p {
+  margin: 0
+}
+
+#imagenDeInvitacion {
+  position: relative;
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+}
+
+#imagenDeInvitacion img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.btn1 {
+  position: absolute;
+  top: 77%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  padding: clamp(8px, 2vw, 16px) clamp(16px, 4vw, 32px);
+  font-size: clamp(30px, 4vw, 30px);
+
+  border: none;
+  background: #000000;
+  color: #ffffff;
+  font-family: CrimsonPro;
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+/* 🔥 FIX IMPORTANTE: SOLO para tu modal del mapa */
+#modalMapa {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+}
+
+/* caja tipo tarjeta */
+.modal-box {
+  position: relative;
+  width: 90%;
+  max-width: 500px;
+  height: 400px;
+
+  margin: auto;
+  top: 50%;
+  transform: translateY(-50%);
+
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* iframe ocupa todo */
+.modal-box iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* botón cerrar */
+.cerrar {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+
+  background: black;
+  color: white;
+  font-size: 14px;
+
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 4px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+/* 🔥 mejora visual del modal de Bootstrap */
+.modal-backdrop {
+  opacity: 0.3 !important;
+}
+
+.galeria-scroll {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  padding: 30px;
+  scroll-snap-type: x mandatory;
+}
+
+.galeria-scroll img {
+  flex: 0 0 auto;
+  width: 200px;
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
+  border-radius: 20px;
+  scroll-snap-align: center;
+}
+
+.galeria-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+#Regalos img {
+  width: 100px;
+  margin: 0 auto 15px;
+}
+
+#Regalos h4 {
+  font-family: CrimsonPro;
+  font-size: 40px;
+  color: #ffffff;
+}
+
+#Regalos p {
+  font-family: CrimsonPro;
+  color: #ffffff;
+  font-size: 20px;
+}
+
+.btn-light {
+  font-family: CrimsonPro;
+  background-color: #ffffff;
+  color: #000000;
+  border: none;
+  border-radius: 10px;
+  display: block;
+  margin: 20px auto;
+
+  font-size: clamp(22px, 4vw, 28px);
+  padding: clamp(8px, 2vw, 16px) clamp(16px, 4vw, 32px);
+}
+
+#SugerirCancion p{
+  font-family: CrimsonPro;
+  font-size: 22px;
+  color: #ffffff;
+}
+
+#SugerirCancion img{
+  width: 100px;
+  margin: 0 auto 15px
+}
+
+#SugerirCancion a{
+  text-decoration: none;
+}
+
+#DressCode img{
+  width: 170px;
+  margin: 0px auto 15px;
+}
+
+
+#DressCode h3{
+  font-family: CrimsonPro;
+  font-size: 40px;
+  color: #ffffff;
+  text-align: center;
+}
+
+#DressCode h4{
+  font-family: CrimsonPro;
+  font-size: 30px;
+  color: #ffffff;
+  text-align: center;
+}
+
+#DressCode p{
+  font-family: CrimsonPro;
+  font-size: 22px;
+  color: #ffffff;
+  text-align: center;
+}
+
+#Asistencia{
+  padding: 20px;
+}
+
+#Asistencia h3{
+  font-family: CrimsonPro;
+  font-size: 35px;
+  color: #ffffff;
+  text-align: center;
+  padding-top: 20px;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+#Asistencia p{
+  color: #ffffff;
+  font-family: CrimsonPro;
+  font-size: 20px;
+  text-align: center;
+}
+
+#Asistencia a{
+  text-decoration: none;
+  padding-bottom: 30px;
+}
+
+.Separador{
+  padding-top: 30px;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+audio {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 30px;
+  display: block;
+}
